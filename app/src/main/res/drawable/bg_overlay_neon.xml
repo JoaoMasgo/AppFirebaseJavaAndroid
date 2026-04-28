@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Fondo del panel -->
+    <item>
+        <shape>
+            <solid android:color="#12151C"/>
+            <corners android:radius="16dp"/>
+        </shape>
+    </item>
+
+    <!-- Borde elegante -->
+    <item>
+        <shape>
+            <corners android:radius="16dp"/>
+            <stroke
+                android:width="3dp"
+                android:color="#66FF2F7D"/>
+        </shape>
+    </item>
+
+</layer-list>

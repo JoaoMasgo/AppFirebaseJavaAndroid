@@ -1,0 +1,131 @@
+<resources>
+
+    <string name="app_name">EntradasYa</string>
+
+    <!-- AdMob banner -->
+    <string name="admob_app_id">ca-app-pub-6469880512290630~8244005140</string>
+
+    <string name="terms_text">
+TÉRMINOS Y CONDICIONES – EntradasYa\n
+\n
+Organizador\n
+EntradasYa es un proyecto independiente.\n
+La app no está afiliada, patrocinada ni asociada a artistas, productoras, recintos, ticketeras, Instagram ni a sus marcas.\n
+\n
+Requisitos de participación\n
+\n
+La participación en los sorteos está permitida únicamente a personas mayores de 18 años.\n
+\n
+Este requisito se aplica solo a la persona que se registra, participa y resulta ganadora del sorteo.\n
+La edad mínima no se aplica al uso de la entrada.\n
+\n
+Si el usuario resulta ganador, podrá utilizar la entrada personalmente o entregarla a un tercero, incluso si dicho tercero no es mayor de 18 años, siempre que el evento permita el ingreso de personas de esa edad.\n
+\n
+Al utilizar la app, el usuario declara bajo su responsabilidad cumplir con el requisito de edad para participar.\n
+\n
+Participación\n
+\n
+La participación en los sorteos es gratuita.\n
+\n
+Cada persona puede participar una sola vez por sorteo.\n
+Los participantes se identifican mediante su dirección de email y su nombre de usuario de Instagram.\n
+\n
+Al participar, el usuario declara que los datos proporcionados son reales, correctos y actualizados.\n
+\n
+El organizador se reserva el derecho de anular participaciones, eliminar chances o bloquear usuarios en caso de detectar datos falsos, uso indebido, fraude o abuso del sistema.\n
+\n
+Anuncios\n
+\n
+La app muestra anuncios.\n
+\n
+La visualización de anuncios para obtener chances adicionales en los sorteos es completamente opcional.\n
+No se garantiza la disponibilidad de anuncios ni la obtención de chances extra, ya que esto depende de terceros proveedores de publicidad.\n
+\n
+Selección del ganador\n
+\n
+El ganador se selecciona de forma aleatoria entre las participaciones válidas registradas al cierre del sorteo.\n
+\n
+El ganador será notificado exclusivamente por email.\n
+Es responsabilidad del usuario revisar su casilla de correo, incluyendo la carpeta de spam o correo no deseado.\n
+\n
+El plazo para responder es de dos (2) días corridos desde el envío del email de notificación.\n
+Si el ganador no responde dentro del plazo, el premio se considerará perdido y se podrá seleccionar un nuevo ganador.\n
+\n
+Premio\n
+\n
+El premio consiste únicamente en una (1) entrada para el evento indicado.\n
+El premio no incluye traslados, alojamiento ni gastos adicionales.\n
+\n
+El premio no puede ser vendido, revendido, subastado ni canjeado por dinero u otros bienes.\n
+\n
+La persona ganadora deberá ser mayor de 18 años.\n
+La entrada podrá ser utilizada por la persona ganadora o bien emitida directamente a nombre de un tercero indicado por el ganador.\n
+\n
+El tercero beneficiario no necesita ser mayor de edad, siempre que cumpla con las condiciones de edad y acceso establecidas por los organizadores del evento.\n
+El organizador del sorteo no verifica la edad ni el acceso del beneficiario y no se responsabiliza por rechazos de ingreso, restricciones o limitaciones impuestas por el evento.\n
+\n
+Una vez emitida la entrada, no podrá modificarse el nombre del beneficiario.\n
+Si los datos proporcionados son incorrectos o inválidos, el premio se perderá.\n
+\n
+Disponibilidad y cancelaciones\n
+\n
+El organizador no garantiza la disponibilidad de entradas ni precios.\n
+\n
+Si por razones como entradas agotadas, cambios de precio, fondos insuficientes u otros motivos no fuera posible adquirir la entrada, el sorteo podrá declararse cancelado o inválido sin derecho a reclamo.\n
+\n
+Si el evento es cancelado, reprogramado o modificado por sus organizadores, el sorteo podrá cancelarse sin derecho a reclamo.\n
+\n
+Aspectos técnicos\n
+\n
+Las participaciones y chances pueden almacenarse de forma local y/o en servidores.\n
+\n
+El organizador no garantiza la persistencia de los datos ante errores técnicos, fallas del sistema, cambios en la infraestructura, desinstalación de la app o eliminación de datos del dispositivo.\n
+\n
+El organizador no se responsabiliza por interrupciones del servicio, caídas de la app, fallas del dispositivo o pérdida de información.\n
+\n
+POLÍTICA DE PRIVACIDAD\n
+\n
+Datos recolectados\n
+\n
+Dirección de email\n
+Nombre de usuario de Instagram\n
+\n
+No se solicitan ni almacenan documentos de identidad ni datos sensibles.\n
+\n
+Uso de los datos\n
+\n
+Los datos personales se utilizan únicamente para:\n
+\n
+Gestionar las participaciones en los sorteos\n
+Identificar a los participantes\n
+Contactar al ganador\n
+\n
+Servicios de terceros\n
+\n
+La app puede utilizar servicios de terceros para la publicación de anuncios, los cuales pueden recolectar información de forma automática conforme a sus propias políticas de privacidad.\n
+\n
+Compartición de datos\n
+\n
+Los datos personales no se comparten con terceros, salvo obligación legal o requerimiento de una autoridad competente.\n
+\n
+Conservación de datos\n
+\n
+Los datos podrán almacenarse durante el tiempo necesario para cumplir con las finalidades del servicio y podrán ser eliminados en cualquier momento por el organizador.\n
+\n
+Cambios\n
+\n
+El organizador se reserva el derecho de modificar estos Términos y la Política de Privacidad en cualquier momento.\n
+La versión vigente será la publicada en la app.\n
+\n
+El uso continuado de la app implica la aceptación de la versión actualizada.\n
+\n
+Ley aplicable\n
+\n
+Estos términos se rigen por las leyes de la República Argentina.\n
+\n
+Contacto\n
+\n
+📩 EntradasYaSoporte@gmail.com
+    </string>
+
+</resources>

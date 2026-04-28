@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "904794825977",
+    "project_id": "entradaya-3e5c7",
+    "storage_bucket": "entradaya-3e5c7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904794825977:android:5d887f861a2e2ccecb6e28",
+        "android_client_info": {
+          "package_name": "com.example.giveapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtHWQIOj31WhEqFqgab4EWhwVvOmlp6ug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

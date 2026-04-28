@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/loginOverlay"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#99000000"
+    android:visibility="gone"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- contenedor del login -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="24dp"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="@drawable/bg_overlay_neon"
+        android:elevation="12dp">
+
+        <!-- título -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Iniciá sesión"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <!-- email -->
+        <EditText
+            android:id="@+id/edtLoginEmail"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:hint="Email"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#99FFFFFF"
+            android:background="@drawable/bg_input_overlay"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp" />
+
+        <!-- contraseña -->
+        <EditText
+            android:id="@+id/edtLoginPass"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:hint="Contraseña"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#99FFFFFF"
+            android:inputType="textPassword"
+            android:background="@drawable/bg_input_overlay"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp" />
+
+        <!-- error -->
+        <TextView
+            android:id="@+id/txtLoginError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FF6B6B"
+            android:textStyle="bold"
+            android:visibility="gone"
+            android:layout_marginTop="8dp" />
+
+        <!-- loading -->
+        <ProgressBar
+            android:id="@+id/loginProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="12dp"
+            android:visibility="gone" />
+
+        <!-- login -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="18dp"
+            android:text="Iniciar sesión"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_overlay_primary" />
+
+        <!-- register -->
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="10dp"
+            android:text="Registrarme"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_overlay_secondary" />
+
+    </LinearLayout>
+
+</FrameLayout>
